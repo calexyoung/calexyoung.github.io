@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>Help and support · SatelliteViewer for Mac</title>
+<style>
+:root{--paper:#f7f9fc;--ink:#172942;--quiet:#42546a;--link:#005997;--line:#ccd8e6;--wash:#e8f1f8;--orbit:#007377}
+@media(prefers-color-scheme:dark){:root{--paper:#101923;--ink:#eff6ff;--quiet:#b0c0d3;--link:#86c9ff;--line:#34475b;--wash:#182c3c;--orbit:#6cdbcf}}
+*{box-sizing:border-box}
+body{background:var(--paper);color:var(--ink);font:1.09rem/1.58 system-ui,-apple-system,sans-serif;margin:auto;max-width:46rem;padding:0 clamp(1.1rem,5vw,2.5rem);overflow-wrap:anywhere}
+header,footer,nav{display:flex;gap:.6rem 1.1rem;align-items:center;flex-wrap:wrap;justify-content:space-between}
+header{padding:1.35rem 0;border-bottom:1px solid var(--line)}
+header a,footer,nav{font-size:.96rem}
+.brand{font-size:1.18rem;font-weight:730;color:var(--ink);display:flex;gap:.65rem;align-items:center;text-decoration:none}
+.orbit{width:1.85rem;height:1.85rem;border-radius:50%;background:var(--orbit);display:inline-block;position:relative;margin:0 .23rem}
+.orbit:after{content:"";position:absolute;inset:25% -24%;border:2px solid var(--ink);border-radius:50%;transform:rotate(-35deg)}
+a{color:var(--link);text-underline-offset:.18em}
+a:focus-visible{outline:3px solid var(--orbit);outline-offset:.2em}
+h1,h2{line-height:1.15;letter-spacing:-.025em;text-wrap:balance}
+h1{margin:.15em 0 .45em;font-size:clamp(2.25rem,6.8vw,3.7rem);letter-spacing:-.04em}
+h2{font-size:1.4rem;margin:1.8em 0 .6em}
+p{margin:.58em 0 1em}
+li{padding:.28em 0}
+ol,ul{padding-left:1.4rem}
+.eyebrow{color:var(--orbit);font-weight:670;font-size:.88rem;letter-spacing:.06em;text-transform:uppercase;margin:2.8rem 0 .55rem}
+.lead{color:var(--quiet);font-size:1.18rem}
+aside{padding:1.2rem 1.4rem;background:var(--wash);border-radius:.8rem;margin-top:2rem}
+aside h2{margin-top:0}
+aside p:last-child{margin-bottom:0}
+footer{border-top:1px solid var(--line);margin-top:2.3rem;padding:1.2rem 0 2.7rem;color:var(--quiet)}
+@media print{nav,.orbit{display:none}body{color:black;background:white;font-size:11pt}h2{break-after:avoid}}
+</style>
+</head>
+<body>
+<header>
+  <a class="brand" href="./"><span class="orbit" aria-hidden="true"></span>SatelliteViewer</a>
+  <nav aria-label="Product"><a href="./#contact">Support</a> <a href="privacy.html">Privacy</a></nav>
+</header>
+<main>
+<p class="eyebrow">Mac · Help and support</p>
+<h1>Explore a storm in orbit</h1>
+<p class="lead">Start with the two Sentinel satellites and their observations from 2024. The example works offline, even on the first launch.</p>
+<h2>Compare the May and October storms</h2>
+<ol>
+  <li>Choose <strong>File → Open 2024 Storm Example</strong>. The calendar starts on May 6–16 in UTC. Select a point on either plot to read the height and Kp at the same time.</li>
+  <li>Choose <strong>Compare Storms</strong>. Day zero is the start of the first three-hour interval at maximum Kp. On May 11, Kp reached 9 at both 00 and 09 UTC. The October maximum started at 21 UTC on October 10.</li>
+  <li>Choose <strong>Save Image</strong> for a figure. To keep an interactive graph for another Mac, save a comparison with its readings and export the <strong>.satcomparison</strong> file. Open it on the other Mac with <strong>File → Import Comparison</strong>.</li>
+</ol>
+<h2>What do the measurements show?</h2>
+<p>The example contains one GPS crossing per satellite per day on May 1–18 and October 1–18, 2024. Heights are measured relative to a sphere of radius 6,378.135 km at 50° N geocentric latitude on the southbound pass. The orbit’s shape, maneuvers and atmospheric drag can all change the result. A change near a storm does not establish its cause.</p>
+<p>The globe and map illustrate fitted paths near May 11. Their accuracy falls away from the date of the observations. Use these views for exploration only. They are unsuitable for navigation, collision avoidance or operational decisions.</p>
+<h2>Open your own orbit data</h2>
+<p>In the Mac App Store edition, choose <strong>File → Open Orbit Files</strong> and select one or more Orbit Mean-Elements Message (OMM) CSV files. Choose files you have permission to use. You can open up to 64 files, 64 MB and 200,000 records in total.</p>
+<p>Each file needs a header and UTC epochs. Include the object name and ID, NORAD catalog number, mean motion and its first two derivatives, eccentricity, inclination, ascending node, argument of pericenter, mean anomaly and BSTAR. The newest record for each object appears on the globe. The charts use the last element epoch per UTC day to estimate mean altitude.</p>
+<p>Choose <strong>File → Show Example Orbits</strong> to clear the session and restore the two example paths. Quitting also clears opened orbit files from memory. Keep the originals if you want to open them again.</p>
+<h2>Missing lines or weather?</h2>
+<p>Check <strong>Data Manager</strong> for the dates you have. A line needs observations on at least two separate UTC days. Gaps indicate missing data. The example has no measurements between its two windows. Opening a recent catalog does not supply earlier history.</p>
+<p>In <strong>Settings → General</strong>, you can allow NOAA downloads for recent Kp and the auroral oval. These products cover recent conditions and do not fill historical gaps. The bundled comparison works with downloads off.</p>
+<aside id="contact">
+  <h2>Contact support</h2>
+  <p>Email <a href="mailto:calexyoung@gmail.com?subject=SatelliteViewer%20support">calexyoung@gmail.com</a>. Include your macOS and SatelliteViewer versions, what you tried and what happened. Remove personal information from screenshots. Please keep passwords, account details and restricted data out of your message.</p>
+</aside>
+<h2>Example data</h2>
+<p>Contains modified Copernicus Sentinel data 2024. <a href="https://doi.org/10.5880/Kp.0001">Kp by Matzka and colleagues (2021), GFZ Helmholtz Centre for Geosciences</a>, selected three-hour intervals under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Find the methods and credits under <strong>Help → Data Sources and Notices</strong>.</p>
+</main>
+<footer><span>SatelliteViewer for Mac</span> <a href="./">Help</a> <a href="privacy.html">Privacy policy</a></footer>
+</body>
+</html>

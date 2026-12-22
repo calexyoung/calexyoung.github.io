@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>Privacy policy · SatelliteViewer for Mac</title>
+<style>
+:root{--paper:#f7f9fc;--ink:#172942;--quiet:#42546a;--link:#005997;--line:#ccd8e6;--wash:#e8f1f8;--orbit:#007377}
+@media(prefers-color-scheme:dark){:root{--paper:#101923;--ink:#eff6ff;--quiet:#b0c0d3;--link:#86c9ff;--line:#34475b;--wash:#182c3c;--orbit:#6cdbcf}}
+*{box-sizing:border-box}
+body{background:var(--paper);color:var(--ink);font:1.09rem/1.58 system-ui,-apple-system,sans-serif;margin:auto;max-width:46rem;padding:0 clamp(1.1rem,5vw,2.5rem);overflow-wrap:anywhere}
+header,footer,nav{display:flex;gap:.6rem 1.1rem;align-items:center;flex-wrap:wrap;justify-content:space-between}
+header{padding:1.35rem 0;border-bottom:1px solid var(--line)}
+header a,footer,nav{font-size:.96rem}
+.brand{font-size:1.18rem;font-weight:730;color:var(--ink);display:flex;gap:.65rem;align-items:center;text-decoration:none}
+.orbit{width:1.85rem;height:1.85rem;border-radius:50%;background:var(--orbit);display:inline-block;position:relative;margin:0 .23rem}
+.orbit:after{content:"";position:absolute;inset:25% -24%;border:2px solid var(--ink);border-radius:50%;transform:rotate(-35deg)}
+a{color:var(--link);text-underline-offset:.18em}
+a:focus-visible{outline:3px solid var(--orbit);outline-offset:.2em}
+h1,h2{line-height:1.15;letter-spacing:-.025em;text-wrap:balance}
+h1{margin:.15em 0 .45em;font-size:clamp(2.25rem,6.8vw,3.7rem);letter-spacing:-.04em}
+h2{font-size:1.4rem;margin:1.8em 0 .6em}
+p{margin:.58em 0 1em}
+li{padding:.28em 0}
+ol,ul{padding-left:1.4rem}
+.eyebrow{color:var(--orbit);font-weight:670;font-size:.88rem;letter-spacing:.06em;text-transform:uppercase;margin:2.8rem 0 .55rem}
+.lead{color:var(--quiet);font-size:1.18rem}
+aside{padding:1.2rem 1.4rem;background:var(--wash);border-radius:.8rem;margin-top:2rem}
+aside h2{margin-top:0}
+aside p:last-child{margin-bottom:0}
+footer{border-top:1px solid var(--line);margin-top:2.3rem;padding:1.2rem 0 2.7rem;color:var(--quiet)}
+@media print{nav,.orbit{display:none}body{color:black;background:white;font-size:11pt}h2{break-after:avoid}}
+</style>
+</head>
+<body>
+<header>
+  <a class="brand" href="./"><span class="orbit" aria-hidden="true"></span>SatelliteViewer</a>
+  <nav aria-label="Product"><a href="./#contact">Support</a> <a href="privacy.html">Privacy</a></nav>
+</header>
+<main>
+<p class="eyebrow">Mac · Effective December 22, 2026</p>
+<h1>Privacy policy</h1>
+<p class="lead">SatelliteViewer works without an account. The app keeps your library on your Mac. It has no advertising, analytics service, tracking SDK or developer-operated cloud storage.</p>
+<h2>What stays on your Mac</h2>
+<p>Settings, favorites, selected missions, saved sets and comparisons are stored locally so you can return to them. Saved comparisons can include names you enter, graph settings and copies of the altitude and Kp readings. These stay until you remove them or clear the app’s data.</p>
+<p>The Mac App Store edition reads the orbit files you choose for the current session. It does not upload them or keep a permanent file-access bookmark. Choosing <strong>File → Show Example Orbits</strong> or quitting clears the open catalog. Saved comparisons, favorites and exports are separate.</p>
+<p>The app does not request access to your physical location, address book, camera or microphone. It does not sell personal data or use it for advertising.</p>
+<h2>Optional network requests</h2>
+<p>The Mac App Store edition starts with downloads off. The example uses files included with the app. If you allow downloads in <strong>Settings → General</strong> and request recent geomagnetic activity or auroral data, the Mac connects directly to NOAA’s Space Weather Prediction Center. Requests identify the product and app version. They do not include your orbit files, comparison names or library.</p>
+<p>As with other internet connections, the provider can see your IP address, request time, requested resource and standard connection information. NOAA handles its own server records under its <a href="https://www.noaa.gov/protecting-your-privacy">privacy policy</a>. SatelliteViewer cannot control those retention periods.</p>
+<p>Switch off downloads to stop new data requests. A request already in progress may finish. The app can still display previously downloaded data. Weather files stay on the Mac until replaced or removed. Opening an external link or sending email uses your browser or mail app independently of the downloads switch.</p>
+<h2>Files you save or share</h2>
+<p>To remove a saved set or comparison, use its management menu in the app. Delete any exported images, tables or comparison files separately in Finder. A comparison file can include hidden lines, readings outside the visible window and the name you gave it. Check the file before sending it to someone else.</p>
+<p>Files you put in a synced folder or a backup may remain in that service after local deletion. Your backup, sync and sharing settings control those copies. Removing the app alone may leave local files or preferences. Contact support for help clearing the app’s storage.</p>
+<h2>Other editions</h2>
+<p>If your copy has additional data sources in Settings, its download options also apply to these features. Enabled catalog layers can request orbit and close-approach data from CelesTrak. Opening mission views can request trajectories from NASA SSCWeb. An optional email address saved in Settings is sent to JPL Horizons in the request header only when Horizons is enabled by a valid contact. Clear the field to stop future Horizons requests.</p>
+<p>If you add a Space-Track account, its username and password are stored in macOS Keychain and sent directly to Space-Track to obtain the catalog. Sign out to remove the saved credentials. Use <strong>Remove Cached Catalog</strong> to delete the separate catalog file. Local timing and refusal records enforce download limits.</p>
+<p>Where available, history updates request public snapshots from GitHub and geomagnetic indices from GFZ. Optional daily checks can run when the app is closed. Disable daily updates in Data Manager or switch off downloads to stop new checks from fetching data. Update history and backup files stay local. Optional failure alerts use macOS notifications, which may appear on the lock screen according to your settings.</p>
+<p>These providers receive connection information as described above and any identifiers needed for the requested public data. Their own privacy policies apply. Downloaded copies, history files and preferences remain local until replaced or removed.</p>
+<h2>Website, diagnostics and support</h2>
+<p>These support pages have no analytics scripts or advertising. GitHub Pages hosts them and <a href="https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages#data-collection">logs visitors’ IP addresses for security</a>. Apple handles purchases and any diagnostic reports you choose to share through macOS under its own privacy settings.</p>
+<p>If you email support, the developer receives your email address, message and any attachments. They are used to reply, investigate the issue and follow up. Correspondence is retained as needed for that purpose or to meet legal obligations. You can request access, correction or deletion by email. The developer has no remote access to your local library.</p>
+<aside>
+  <h2>Privacy questions</h2>
+  <p>Contact the SatelliteViewer developer at <a href="mailto:calexyoung@gmail.com?subject=SatelliteViewer%20privacy">calexyoung@gmail.com</a>. Please do not include passwords or restricted data. Any policy changes will be posted here with a new effective date.</p>
+</aside>
+</main>
+<footer><span>SatelliteViewer for Mac</span> <a href="./">Help</a> <a href="privacy.html">Privacy policy</a></footer>
+</body>
+</html>
