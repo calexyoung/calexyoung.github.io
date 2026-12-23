@@ -6,7 +6,7 @@
 <meta name="color-scheme" content="light dark">
 <meta name="referrer" content="no-referrer">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
-<title>Help and support · SatelliteViewer for Mac</title>
+<title>Help and support · satellitetracks for Mac</title>
 <style>
 :root{--paper:#f7f9fc;--ink:#172942;--quiet:#42546a;--link:#005997;--line:#ccd8e6;--wash:#e8f1f8;--orbit:#007377}
 @media(prefers-color-scheme:dark){:root{--paper:#101923;--ink:#eff6ff;--quiet:#b0c0d3;--link:#86c9ff;--line:#34475b;--wash:#182c3c;--orbit:#6cdbcf}}
@@ -37,13 +37,17 @@ footer{border-top:1px solid var(--line);margin-top:2.3rem;padding:1.2rem 0 2.7re
 </head>
 <body>
 <header>
-  <a class="brand" href="./"><span class="orbit" aria-hidden="true"></span>SatelliteViewer</a>
+  <a class="brand" href="./"><span class="orbit" aria-hidden="true"></span>satellitetracks</a>
   <nav aria-label="Product"><a href="./#contact">Support</a> <a href="privacy.html">Privacy</a></nav>
 </header>
 <main>
 <p class="eyebrow">Mac · Help and support</p>
 <h1>Explore a storm in orbit</h1>
 <p class="lead">Start with the two Sentinel satellites and their observations from 2024. The example works offline, even on the first launch.</p>
+<h2>See both satellites</h2>
+<p>On first launch, satellitetracks opens the map with Sentinel-2A (S2A) and Sentinel-2B (S2B) selected. The clock starts paused at 10:00 UTC on May 11, 2024. Press <strong>Play</strong> to watch their paths. The globe can hide one satellite behind Earth. Choose <strong>Map</strong> to see both.</p>
+<p>Choose <strong>Reset Example</strong> if you clear a track, hide a satellite with a filter or move the clock more than a day from the example. If you opened your own files, <strong>File → Show Example Orbits</strong> replaces that session with the example.</p>
+<p>In an earlier version named SatelliteViewer, choose <strong>File → Show Example Orbits</strong>, switch to <strong>Map</strong>, open <strong>Missions</strong>, click <strong>S2A</strong> and Command-click <strong>S2B</strong>.</p>
 <h2>Compare the May and October storms</h2>
 <ol>
   <li>Choose <strong>File → Open 2024 Storm Example</strong>. The calendar starts on May 6–16 in UTC. Select a point on either plot to read the height and Kp at the same time.</li>
@@ -56,17 +60,17 @@ footer{border-top:1px solid var(--line);margin-top:2.3rem;padding:1.2rem 0 2.7re
 <h2>Open your own orbit data</h2>
 <p>In the Mac App Store edition, choose <strong>File → Open Orbit Files</strong> and select one or more Orbit Mean-Elements Message (OMM) CSV files. Choose files you have permission to use. You can open up to 64 files, 64 MB and 200,000 records in total.</p>
 <p>Each file needs a header and UTC epochs. Include the object name and ID, NORAD catalog number, mean motion and its first two derivatives, eccentricity, inclination, ascending node, argument of pericenter, mean anomaly and BSTAR. The newest record for each object appears on the globe. The charts use the last element epoch per UTC day to estimate mean altitude.</p>
-<p>Choose <strong>File → Show Example Orbits</strong> to clear the session and restore the two example paths. Quitting also clears opened orbit files from memory. Keep the originals if you want to open them again.</p>
+<p>Quitting clears opened orbit files from memory. Keep the originals if you want to open them again.</p>
 <h2>Missing lines or weather?</h2>
 <p>Check <strong>Data Manager</strong> for the dates you have. A line needs observations on at least two separate UTC days. Gaps indicate missing data. The example has no measurements between its two windows. Opening a recent catalog does not supply earlier history.</p>
 <p>In <strong>Settings → General</strong>, you can allow NOAA downloads for recent Kp and the auroral oval. These products cover recent conditions and do not fill historical gaps. The bundled comparison works with downloads off.</p>
 <aside id="contact">
   <h2>Contact support</h2>
-  <p>Email <a href="mailto:calexyoung@gmail.com?subject=SatelliteViewer%20support">calexyoung@gmail.com</a>. Include your macOS and SatelliteViewer versions, what you tried and what happened. Remove personal information from screenshots. Please keep passwords, account details and restricted data out of your message.</p>
+  <p>Email <a href="mailto:calexyoung@gmail.com?subject=satellitetracks%20support">calexyoung@gmail.com</a>. Include the versions of macOS and the app you’re using, what you tried and what happened. Remove personal information from screenshots. Please keep passwords, account details and restricted data out of your message.</p>
 </aside>
 <h2>Example data</h2>
 <p>Contains modified Copernicus Sentinel data 2024. <a href="https://doi.org/10.5880/Kp.0001">Kp by Matzka and colleagues (2021), GFZ Helmholtz Centre for Geosciences</a>, selected three-hour intervals under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Find the methods and credits under <strong>Help → Data Sources and Notices</strong>.</p>
 </main>
-<footer><span>SatelliteViewer for Mac</span> <a href="./">Help</a> <a href="privacy.html">Privacy policy</a></footer>
+<footer><span>satellitetracks for Mac</span> <a href="./">Help</a> <a href="privacy.html">Privacy policy</a></footer>
 </body>
 </html>
